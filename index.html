@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://jfeng301.github.io/">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Jingyi Feng, Machine Learning PhD student at the Georgia Institute of Technology. Research in scientific machine learning and reduced-order modeling.">
   <title>Jingyi Feng | Academic Homepage</title>
@@ -50,7 +50,9 @@
     .affiliation span { display: block; white-space: nowrap; }
     .degree { font-weight: 600; }
     .profile-links { display: grid; gap: 5px; margin: 14px 0 0; font-size: .87rem; }
-    .profile-links a { display: inline-flex; align-items: center; gap: 8px; justify-self: start; text-decoration-color: #a0b9d3; }
+    .profile-links a { display: inline-flex; align-items: center; gap: 8px; justify-self: start; width: max-content; white-space: nowrap; text-decoration: none; }
+    .profile-links a span:last-child { text-decoration: underline; text-decoration-color: #a0b9d3; }
+    .profile-links a:hover span:last-child { text-decoration-thickness: 2px; }
     .profile-icon { flex: 0 0 20px; display: inline-block; text-align: center; font-size: .88rem; line-height: 1.25; }
     section { scroll-margin-top: 24px; }
     section + section { margin-top: 34px; }
